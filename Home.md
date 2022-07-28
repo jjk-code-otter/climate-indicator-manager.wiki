@@ -16,3 +16,5 @@ Welcome to the climate-indicator-manager wiki!
 
 * Read monthly
 * calculate: annual averages, partial year averages, ranks, merge series (mean/median and spread)
+* plot nice maps
+* read and write
